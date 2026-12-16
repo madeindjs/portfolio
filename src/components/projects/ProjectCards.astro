@@ -1,4 +1,5 @@
 ---
+import calibrsImage from "../../assets/img/projects/calibrs.rsseau.fr.png";
 import isignifImage from "../../assets/img/projects/isignif.fr.png";
 import lotoRsseauImage from "../../assets/img/projects/loto.rsseau.fr.png";
 import natureCoiffureImage from "../../assets/img/projects/nature-coiffure-martine.fr.png";
@@ -21,6 +22,17 @@ const repositories = await fetchMyRepositories();
 repositories.push(await fetchGithubRepositoryInfo("spider-rs/spider"));
 
 const projects: Project[] = [
+  {
+    title: "calibrs",
+    description: {
+      en: "A Calibre alternative written in Rust to manage ebooks, comics and manga. Your files are the library: metadata is written into the files, and books are converted on the fly when sent to a Kobo.",
+      fr: "Une alternative à Calibre écrite en Rust pour gérer ebooks, BD et mangas. Vos fichiers sont la bibliothèque : les métadonnées sont écrites dans les fichiers, et les livres sont convertis à la volée vers une Kobo.",
+    },
+    topics: ["rust", "iced", "sqlite", "kobo"],
+    github: "https://github.com/madeindjs/calibrs",
+    url: "https://calibrs.rsseau.fr/",
+    image: calibrsImage,
+  },
   {
     title: "nature coiffure martine",
     description: {
